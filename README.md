@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi, I'm Mehmet Saydut
 
-<!--
-**mehmetq/mehmetq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior cybersecurity candidate based in Istanbul. I taught myself security with Kali Linux, and I write Python scripts that automate security tasks. I also build mobile apps with Flutter and Dart, and I have published several apps on Google Play.
 
-Here are some ideas to get you started:
+### What I work on
+- Python security automation
+- Network security and vulnerability analysis
+- Social engineering awareness and test scenarios
+- Mobile apps with Flutter, Dart and Supabase
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Certificate
+- Google Cybersecurity Professional Certificate (2025)
+
+### Tools
+Python · Kali Linux · Linux CLI · Flutter · Dart · Supabase · Git
+
+### Looking for
+Junior SOC, threat intelligence or security analyst roles. Open to remote work.
+
+Contact: [LinkedIn](https://www.linkedin.com/in/mehmet-s-6037a6203/)
