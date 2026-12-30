@@ -1,20 +1,20 @@
-## Hi, I'm Mehmet Saydut
+## Mehmet Saydut
+Security · Python · Flutter · Istanbul
 
-Junior cybersecurity candidate based in Istanbul. I taught myself security with Kali Linux, and I write Python scripts that automate security tasks. I also build mobile apps with Flutter and Dart, and I have published several apps on Google Play.
+I got into tech through Kali Linux and never really left.
+Now I write Python tools that automate security work, and I build mobile apps with Flutter. A few of them are live on Google Play.
 
-### What I work on
-- Python security automation
+**Focus**
+- Security automation with Python
 - Network security and vulnerability analysis
-- Social engineering awareness and test scenarios
+- Social engineering awareness
 - Mobile apps with Flutter, Dart and Supabase
 
-### Certificate
-- Google Cybersecurity Professional Certificate (2025)
+**Certified**
+Google Cybersecurity Professional Certificate
 
-### Tools
-Python · Kali Linux · Linux CLI · Flutter · Dart · Supabase · Git
+**Stack**
+![Python](https://img.shields.io/badge/Python-1f1f1f?style=flat-square&logo=python&logoColor=white) ![Kali Linux](https://img.shields.io/badge/Kali_Linux-1f1f1f?style=flat-square&logo=kalilinux&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-1f1f1f?style=flat-square&logo=linux&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-1f1f1f?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-1f1f1f?style=flat-square&logo=dart&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-1f1f1f?style=flat-square&logo=supabase&logoColor=white) ![Git](https://img.shields.io/badge/Git-1f1f1f?style=flat-square&logo=git&logoColor=white)
 
-### Looking for
-Junior SOC, threat intelligence or security analyst roles. Open to remote work.
-
-Contact: [LinkedIn](https://www.linkedin.com/in/mehmet-s-6037a6203/)
+**Contact**
+Say hi on [LinkedIn](https://www.linkedin.com/in/mehmet-s-6037a6203/).
